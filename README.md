@@ -6,7 +6,8 @@ Not all projects are public at the moment as I am still in the process of re-wri
 
 ### Projects
 (As of Dec 2026)
-- [Inception of Things](https://github.com/Heixier/inception-of-things) ![kube](https://img.shields.io/badge/kubernetes-white?logo=kubernetes)
+- [Inception of Things](https://github.com/Heixier/inception-of-things) (Latest)
+![kube](https://img.shields.io/badge/kubernetes-white?logo=kubernetes) ![docker](https://img.shields.io/badge/docker-white?logo=docker) ![ansible](https://img.shields.io/badge/ansible-%23EE0000?logo=Ansible) ![argo](https://img.shields.io/badge/argocd-white?logo=argo)
 - Mini Python RPG Game ([Graphics ver. w/ FFY07](https://github.com/FFY07/rpg-game) | [Text-Based ver.](https://github.com/Heixier/ai-forest))
 - [42 Evaluation scripts](https://github.com/Heixier/eval)
 - [42 C Projects](https://github.com/Heixier/veryc)
