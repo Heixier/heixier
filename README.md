@@ -178,7 +178,7 @@ Below are the technologies I have used in my projects so far:
     </table>
 </div>
 
-### Older
+#### Other
 <div align=center>
     <table>
         <tr>
